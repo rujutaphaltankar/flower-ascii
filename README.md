@@ -10,7 +10,7 @@ rotating rose. Press Escape to close it. Tkinter is included with standard
 Python on Windows.
 
 ## Features
-- A large centered graphical 3D flower
+- A large cinematic rose with shaded petals, soft shadows, and a detailed stem
 - Continuous rotation
 - Full-screen black presentation
 - No terminal interaction required
