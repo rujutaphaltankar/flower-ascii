@@ -5,14 +5,14 @@ A graphical 3D flower viewer with a flower picker.
 ## Run
     python main.py
 
-The app opens a window where you can choose Rose, Tulip, Sunflower, Daisy, or
-Cosmos. You can rotate the selected flower or play a bloom animation. Tkinter
-is included with standard Python on Windows.
+The app opens full screen on a black background and continuously shows a
+rotating rose. Press Escape to close it. Tkinter is included with standard
+Python on Windows.
 
 ## Features
-- 5 flowers: rose, tulip, sunflower, daisy, cosmos
-- Graphical flower selector and rendered 3D point-cloud artwork
-- Rotating view and bloom animation
+- A large centered graphical 3D flower
+- Continuous rotation
+- Full-screen black presentation
 - No terminal interaction required
 
 ## How it works
