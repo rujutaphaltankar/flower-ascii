@@ -1,18 +1,19 @@
-# ASCII Flower Studio
+# Flower Studio
 
-3D flowers rendered in your terminal with ASCII characters.
+A graphical 3D flower viewer with a flower picker.
 
 ## Run
     python main.py
 
-Needs Python 3.8+ and a terminal with ANSI color support (Windows Terminal,
-PowerShell, VS Code terminal, macOS/Linux terminals). No extra packages.
+The app opens a window where you can choose Rose, Tulip, Sunflower, Daisy, or
+Cosmos. You can rotate the selected flower or play a bloom animation. Tkinter
+is included with standard Python on Windows.
 
 ## Features
 - 5 flowers: rose, tulip, sunflower, daisy, cosmos
-- Real 3D: rotation matrix, camera tilt, z-buffer, depth shading
-- Brightness ramp ` .:-=+*#%@` for shading, ANSI 256 colors
-- Rotating view, bloom animation, random garden, save frame to .txt
+- Graphical flower selector and rendered 3D point-cloud artwork
+- Rotating view and bloom animation
+- No terminal interaction required
 
 ## How it works
 1. Each flower is a cloud of 3D points (math: rose curves, golden-angle spirals).
