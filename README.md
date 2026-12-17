@@ -1,18 +1,21 @@
 # Flower Studio
 
-A graphical 3D flower viewer with a flower picker.
+A relaxing, full-screen flower viewer with a softly lit garden backdrop and an
+interactive flower picker.
 
 ## Run
     python main.py
 
-The app opens full screen on a black background and continuously shows a
-rotating rose. Press Escape to close it. Tkinter is included with standard
-Python on Windows.
+The app opens with a rotating rose. Choose a flower from the garden panel, or
+use the Left and Right arrow keys to browse. Press Space or the Pause button to
+stop or resume the rotation, F11 to toggle full screen, and Escape or the close
+button to exit. Tkinter is included with standard Python on Windows.
 
 ## Features
-- A large cinematic rose with shaded petals, soft shadows, and a detailed stem
-- Continuous rotation
-- Full-screen black presentation
+- A soft, atmospheric garden background with subtle lights and texture
+- Shaded, rotating rose, tulip, sunflower, daisy, and cosmos blooms
+- A clear flower picker and pause/resume controls
+- Responsive full-screen presentation
 - No terminal interaction required
 
 ## How it works
