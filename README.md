@@ -14,8 +14,8 @@ close the animation. Tkinter is included with standard Python on Windows.
 - No menus, text, or other on-screen controls
 
 ## How it works
-The rose is built from 3D petal points. The animation gradually opens the petal
-model, rotates it in space, and projects depth-shaded points onto the screen.
+The rose uses curved 3D petal meshes with smooth shading. The petals open over
+time while the flower turns in perspective.
 
 ## Files
 flowers.py (3D flower model) | gui.py (animation and renderer) | main.py (entry point)
