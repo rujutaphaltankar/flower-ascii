@@ -1,29 +1,21 @@
-# Flower Studio
+# Flower Bloom
 
-A relaxing, full-screen flower viewer with a softly lit garden backdrop and an
-interactive flower picker.
+A full-screen, 3D-style rose that opens from a bud into a bloom.
 
 ## Run
     python main.py
 
-The app opens with a rotating rose. Choose a flower from the garden panel, or
-use the Left and Right arrow keys to browse. Press Space or the Pause button to
-stop or resume the rotation, F11 to toggle full screen, and Escape or the close
-button to exit. Tkinter is included with standard Python on Windows.
+Run `python main.py` to watch the rose bloom and gently turn. Press Escape to
+close the animation. Tkinter is included with standard Python on Windows.
 
 ## Features
-- A soft, atmospheric garden background with subtle lights and texture
-- Shaded, rotating rose, tulip, sunflower, daisy, and cosmos blooms
-- A clear flower picker and pause/resume controls
-- Responsive full-screen presentation
-- No terminal interaction required
+- A single flower on a quiet, dark background
+- A smooth opening animation with perspective, depth, and soft lighting
+- No menus, text, or other on-screen controls
 
 ## How it works
-1. Each flower is a cloud of 3D points (math: rose curves, golden-angle spirals).
-2. `render.Canvas.draw` rotates points around Y, tilts the camera, projects to 2D.
-3. The z-buffer keeps only the nearest point per character cell.
-4. Brightness = surface shade x depth, mapped to a character in the ramp.
+The rose is built from 3D petal points. The animation gradually opens the petal
+model, rotates it in space, and projects depth-shaded points onto the screen.
 
 ## Files
-config.py (settings) | flowers.py (models) | render.py (3D engine)
-animate.py (animations) | garden.py (scene) | main.py (menu)
+flowers.py (3D flower model) | gui.py (animation and renderer) | main.py (entry point)

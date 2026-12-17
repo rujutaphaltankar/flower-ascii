@@ -98,7 +98,7 @@ def petal_flower(petals, layers, bloom, colors, size=1.0, shrink=0.2,
     bloom = max(0.05, min(1.0, bloom))
     pts = []
     for L in range(layers):
-        sz = size * (1 - shrink * L) * (0.35 + 0.65 * bloom)
+        sz = size * (1 - shrink * L) * (0.08 + 0.92 * bloom)
         off = L * math.pi / petals
         lift = 0.06 * L
         col = colors[L % len(colors)]
